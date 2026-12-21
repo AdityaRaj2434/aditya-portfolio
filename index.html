@@ -1453,15 +1453,17 @@
                   <div className="flex gap-2 font-mono text-xs font-semibold">
                     <span className="px-2.5 py-1 bg-black/5 rounded-md">Python</span>
                     <span className="px-2.5 py-1 bg-black/5 rounded-md">OpenCV</span>
-                    <span className="px-2.5 py-1 bg-black/5 rounded-md">ML</span>
+                    <span className="px-2.5 py-1 bg-black/5 rounded-md">CNN</span><span className="px-2.5 py-1 bg-black/5 rounded-md">Keras</span>
                   </div>
                 </div>
                 <p className="text-sm text-subtle leading-relaxed mb-5 font-sans font-medium">
-                  Engineered an end-to-end computer vision workflow using OpenCV for grayscale conversion, Canny edge detection, and geometric feature extraction to accurately classify genuine vs. counterfeit notes.
+                  A solo learning project: a Keras CNN trained to classify currency note images as Real or Fake, with OpenCV preprocessing and a desktop interface for testing notes. On the project's labelled dataset it classifies 62 of 68 images correctly.
                 </p>
-                <div className="p-4 rounded-xl bg-obsidian text-parchment font-mono text-xs overflow-x-auto">
-                  <code>pipeline = cv2.Canny(gray, 100, 200) → extract_descriptors() → classifier.predict(features)</code>
+                <img src="https://raw.githubusercontent.com/AdityaRaj2434/FakeCurrencyDetection/main/assets/screenshots/result-100.png" alt="Fake Currency Detection predicting a real 100 rupee note" loading="lazy" className="w-full rounded-2xl border border-black/10 mb-5" />
+                <div className="p-4 rounded-xl bg-obsidian text-parchment font-mono text-xs overflow-x-auto mb-5">
+                  <code>note image → OpenCV preprocessing → CNN (Conv2D ×2 → Dense 256) → Real / Fake</code>
                 </div>
+                <a href="https://github.com/AdityaRaj2434/FakeCurrencyDetection" target="_blank" rel="noreferrer" className="inline-block px-6 py-3 bg-obsidian text-white hover:bg-neutral-800 text-xs font-mono rounded-xl transition-all shadow-md active:scale-95 font-semibold">View on GitHub ➔</a>
               </div>
             </section>
 
