@@ -1264,9 +1264,9 @@
                 <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4 pb-5 border-b border-black/10 mb-6">
                   <div>
                     <div className="inline-block px-3 py-1 bg-accentViolet/10 text-accentViolet text-[11px] font-mono font-bold rounded-full uppercase tracking-wider mb-1">
-                      ✦ Flagship Research Project
+                      ✦ College Major Project · Team Leader
                     </div>
-                    <h3 className="text-2xl sm:text-4xl font-extrabold text-obsidian">Fusion Forge — Agentic AI Platform</h3>
+                    <h3 className="text-2xl sm:text-4xl font-extrabold text-obsidian">FusionForge AI — Unified AI Workspace</h3>
                   </div>
                   <div className="flex flex-wrap gap-1.5">
                     {['Python', 'LangChain', 'RAG', 'FAISS', 'Streamlit', 'LLM APIs'].map((tag) => (
@@ -1277,29 +1277,40 @@
                   </div>
                 </div>
 
+                <p className="text-sm sm:text-base text-subtle leading-relaxed font-medium mb-6 max-w-3xl">
+                  My college major project at KG Reddy College of Engineering and Technology, built with a team of five under the mentorship of Ms. Nasra Fatima — I led the team. FusionForge AI brings an LLM chatbot, document question-answering, a Python interpreter, data visualisation, and a YouTube summariser together in one Streamlit workspace.
+                </p>
+
+                <img
+                  src="https://raw.githubusercontent.com/AdityaRaj2434/FusionForgeAI/main/assets/screenshots/chatbot.png"
+                  alt="FusionForge AI chatbot answering a question"
+                  loading="lazy"
+                  className="w-full aspect-video object-cover object-top rounded-2xl border border-black/10 mb-6"
+                />
+
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6">
                   <div className="p-5 rounded-2xl bg-white/70 border border-black/5">
-                    <span className="font-mono text-xs font-bold text-accentViolet block mb-1">01. Context-Aware RAG Engine</span>
+                    <span className="font-mono text-xs font-bold text-accentViolet block mb-1">01. LLM Chatbot & Document Q&A (RAG)</span>
                     <p className="text-xs text-subtle leading-relaxed font-medium">
-                      Integrated FAISS vector store for semantic search and multi-turn Q&A across unstructured PDF, CSV, and plain-text data.
+                      A conversational LLM assistant, plus document question-answering powered by retrieval-augmented generation with a FAISS vector store over uploaded PDFs and text files.
                     </p>
                   </div>
                   <div className="p-5 rounded-2xl bg-white/70 border border-black/5">
-                    <span className="font-mono text-xs font-bold text-accentViolet block mb-1">02. Autonomous Web Retrieval</span>
+                    <span className="font-mono text-xs font-bold text-accentViolet block mb-1">02. Python Interpreter</span>
                     <p className="text-xs text-subtle leading-relaxed font-medium">
-                      Orchestrated LangChain agents with keyword-triggered real-time web retrieval, slashing manual data lookup friction.
+                      Write Python in the interface, run it, and see the output immediately — handy for testing ideas and data-science snippets.
                     </p>
                   </div>
                   <div className="p-5 rounded-2xl bg-white/70 border border-black/5">
-                    <span className="font-mono text-xs font-bold text-accentViolet block mb-1">03. Sandboxed Python Runtime</span>
+                    <span className="font-mono text-xs font-bold text-accentViolet block mb-1">03. Visualizer</span>
                     <p className="text-xs text-subtle leading-relaxed font-medium">
-                      Built safe real-time code execution inside the app, mirroring production-grade AI code assistant safety layers.
+                      Turn an uploaded CSV or a text topic into charts and diagrams, so patterns in data are easy to see and explain.
                     </p>
                   </div>
                   <div className="p-5 rounded-2xl bg-white/70 border border-black/5">
-                    <span className="font-mono text-xs font-bold text-accentViolet block mb-1">04. Multilingual YouTube Agents</span>
+                    <span className="font-mono text-xs font-bold text-accentViolet block mb-1">04. YouTube Summarizer</span>
                     <p className="text-xs text-subtle leading-relaxed font-medium">
-                      Automated transcript extraction and summarization in English, Hindi, and Telugu using custom prompt chains.
+                      Paste a video URL to get a structured summary with key concepts and a chapter-wise breakdown, in your chosen language.
                     </p>
                   </div>
                 </div>
@@ -1340,9 +1351,16 @@
                   </div>
                 </div>
 
-                <div className="mt-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2 text-xs font-mono text-subtle pt-4 border-t border-black/10 font-medium">
-                  <span>Taylor & Francis Publication DOI: 10.1201/9781003675242-35</span>
-                  <span className="font-bold text-obsidian">Peer-Reviewed Book Chapter (2025)</span>
+                <div className="mt-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 text-xs font-mono text-subtle pt-4 border-t border-black/10 font-medium">
+                  <span>Taylor & Francis book chapter (2025) · DOI: 10.1201/9781003675242-35</span>
+                  <div className="flex flex-wrap gap-2">
+                    <a href="https://github.com/AdityaRaj2434/FusionForgeAI" target="_blank" rel="noopener noreferrer" className="px-3.5 py-1.5 bg-obsidian text-white rounded-xl text-xs font-mono font-medium hover:bg-neutral-800 transition-all">
+                      View on GitHub ➔
+                    </a>
+                    <a href="https://doi.org/10.1201/9781003675242-35" target="_blank" rel="noopener noreferrer" className="px-3.5 py-1.5 bg-accentViolet text-white rounded-xl text-xs font-mono font-medium hover:opacity-90 transition-all">
+                      Read the Paper ➔
+                    </a>
+                  </div>
                 </div>
               </div>
             </section>
